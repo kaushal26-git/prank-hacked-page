@@ -30,14 +30,14 @@ giftBox.addEventListener("click",()=>{
   box.style.paddingTop ='200px';
   
 
-  // Add to body
+  
   document.body.appendChild(box);
 
-  // Fade in
+ 
   setTimeout(() => {
     box.style.opacity = '1';
   }, 10);
 
-  // Auto remove after 4 seconds
+  
   
 });
