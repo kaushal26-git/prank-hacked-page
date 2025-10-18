@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0; 
+    box-sizing: border-box;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+    background:linear-gradient(145deg,rgb(115, 231, 115),rgb(208, 243, 209),rgb(214, 6, 134))
+}
+.box-container{
+    width: 400px;
+    background-color:white;
+    border-radius: 15px;
+}
+.box-container p{
+    text-align: center;
+    margin: 20px 0px 20px 0px;
+    font-size: 20px;
+}
+.box-img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+}
+.box-img img{
+  
+    margin-bottom: 20px;
+    animation:giftBox 3s ease-in-out 0s infinite;
+    cursor: pointer;
+}
+.box-container h2{
+ text-align: center;
+}
+
+@keyframes giftBox {
+    
+   from{width: 200px;
+height: 200px;}
+   to{width: 150px;
+height: 150px;}
+}
